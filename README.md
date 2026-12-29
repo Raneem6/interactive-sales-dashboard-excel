@@ -41,4 +41,4 @@ This project uses sample data for portfolio and learning purposes and demonstrat
 ## Author
 
 **Raneem Alzahrani**  
-[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://raneem-career-portfolio.raneem7788.chatgpt.site/) · [GitHub](https://github.com/Raneem6)
+[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://raneem-alzahrani.netlify.app/#work) · [GitHub](https://github.com/Raneem6)
